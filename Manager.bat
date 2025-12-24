@@ -1,6 +1,7 @@
 @echo off
 setlocal enabledelayedexpansion
 
+
 REM Request administrative privileges
 net session >nul 2>&1
 if %errorLevel% neq 0 (
